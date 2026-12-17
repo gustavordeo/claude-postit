@@ -1,0 +1,8 @@
+{
+  "name": "postit",
+  "version": "0.1.0",
+  "description": "Postit: lembretes com tags e horário, compartilhados entre todas as sessões do Claude",
+  "author": { "name": "gustavordeo" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

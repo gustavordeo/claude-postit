@@ -1,0 +1,13 @@
+{
+  "name": "claude-postit",
+  "description": "Postit: lembretes compartilhados entre todas as sessões do Claude",
+  "owner": {
+    "name": "gustavordeo"
+  },
+  "plugins": [
+    {
+      "name": "postit",
+      "source": "./"
+    }
+  ]
+}
